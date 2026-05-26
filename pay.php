@@ -79,12 +79,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
             $pdo->rollBack();
             $error = "Error saving invoice: " . $e->getMessage();
         }
-    
     }
-    header(location:'home.php');
-    exit();
 }
-?><!DOCTYPE html>
+?>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <!-- your original head content remains here -->
